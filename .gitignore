@@ -1,0 +1,77 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# Virtual Environment
+# ==========================
+venv/
+env/
+ENV/
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# SQLite Database
+# ==========================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================
+# Power BI
+# ==========================
+*.pbix.autosave
+*.tmp
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Python Build Files
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+
+# ==========================
+# Testing
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+data/begin_inventory.csv
+data/end_inventory.csv
+data/purchase_prices.csv
+data/purchases.csv
+data/sales.csv
+inventory.db
+venv/
+logs/
+__pycache__/
